@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Virasat</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">Virasat</a><a href="index.html#shelf">Shop</a><a href="index.html#wish">Wishlist</a><a href="index.html#cart">Cart</a><a href="login.html">Sign in</a></header>
+<section class="hero">
+  <h1>Your seniors have already bought it.</h1>
+  <p>Virasat means legacy. Buy books, lab gear and room essentials from students who are done with them.</p>
+  <a class="btn" href="#shelf">See the shelf</a>
+</section>
+<aside class="deal"><h2>Deal of the week: first-year book set</h2><p>₹780 instead of ₹2100.</p><label class="btn" for="p2">Add or remove this deal</label></aside>
+<p class="quote">“One senior’s last semester is your first head start.” 🎓</p>
+<nav id="shelf" aria-label="Categories">
+  <input type="radio" name="cat" id="all" checked><label for="all">Everything</label>
+  <input type="radio" name="cat" id="books"><label for="books">Books and drawing</label>
+  <input type="radio" name="cat" id="lab"><label for="lab">Lab gear</label>
+  <input type="radio" name="cat" id="room"><label for="room">Room and campus</label>
+  <input type="radio" name="cat" id="more"><label for="more">Fashion, sports and tech</label>
+</nav>
+<main>
+  <article class="card books">
+    
+    <input type="checkbox" class="like" id="w1"><label class="heart" for="w1" title="Save to wishlist">♥</label>
+    <div class="pic">📐<img src="images/1.jpg" alt=""></div>
+    <h3>Engineering drawing kit</h3>
+    <p><b>₹320</b> <s>₹850</s></p>
+    <details><summary>Note from a Mechanical senior</summary><p>Drafter is tight and accurate. Sheet clips included.</p></details>
+    <input type="checkbox" class="add" id="p1" form="order" name="item1" value="Engineering drawing kit, Rs 320"><label class="btn" for="p1"></label>
+  </article>
+  <article class="card books">
+    <span class="sticker">Hot deal 🔥</span>
+    <input type="checkbox" class="like" id="w2"><label class="heart" for="w2" title="Save to wishlist">♥</label>
+    <div class="pic">📚<img src="images/2.jpg" alt=""></div>
+    <h3>First-year book set</h3>
+    <p><b>₹780</b> <s>₹2100</s></p>
+    <details><summary>Note from a CSE senior</summary><p>Important questions are already marked in pencil.</p></details>
+    <input type="checkbox" class="add" id="p2" form="order" name="item2" value="First-year book set, Rs 780"><label class="btn" for="p2"></label>
+  </article>
+  <article class="card lab">
+    
+    <input type="checkbox" class="like" id="w3"><label class="heart" for="w3" title="Save to wishlist">♥</label>
+    <div class="pic">🥼<img src="images/3.jpg" alt=""></div>
+    <h3>Lab coat, size M</h3>
+    <p><b>₹150</b> <s>₹400</s></p>
+    <details><summary>Note from a ECE senior</summary><p>Washed, with no stains. All buttons present.</p></details>
+    <input type="checkbox" class="add" id="p3" form="order" name="item3" value="Lab coat, size M, Rs 150"><label class="btn" for="p3"></label>
+  </article>
+  <article class="card lab">
+    <span class="sticker">Senior’s pick ⭐</span>
+    <input type="checkbox" class="like" id="w4"><label class="heart" for="w4" title="Save to wishlist">♥</label>
+    <div class="pic">🧮<img src="images/4.jpg" alt=""></div>
+    <h3>Scientific calculator</h3>
+    <p><b>₹500</b> <s>₹1100</s></p>
+    <details><summary>Note from a Civil senior</summary><p>New battery put in last month.</p></details>
+    <input type="checkbox" class="add" id="p4" form="order" name="item4" value="Scientific calculator, Rs 500"><label class="btn" for="p4"></label>
+  </article>
+  <article class="card room">
+    
+    <input type="checkbox" class="like" id="w5"><label class="heart" for="w5" title="Save to wishlist">♥</label>
+    <div class="pic">💡<img src="images/5.jpg" alt=""></div>
+    <h3>Study table lamp</h3>
+    <p><b>₹280</b> <s>₹700</s></p>
+    <details><summary>Note from a IT senior</summary><p>Three brightness levels, all working.</p></details>
+    <input type="checkbox" class="add" id="p5" form="order" name="item5" value="Study table lamp, Rs 280"><label class="btn" for="p5"></label>
+  </article>
+  <article class="card room">
+    
+    <input type="checkbox" class="like" id="w6"><label class="heart" for="w6" title="Save to wishlist">♥</label>
+    <div class="pic">🫖<img src="images/6.jpg" alt=""></div>
+    <h3>Electric kettle</h3>
+    <p><b>₹350</b> <s>₹900</s></p>
+    <details><summary>Note from a CSE senior</summary><p>Saved me during every exam week.</p></details>
+    <input type="checkbox" class="add" id="p6" form="order" name="item6" value="Electric kettle, Rs 350"><label class="btn" for="p6"></label>
+  </article>
+  <article class="card room">
+    <span class="sticker">Almost new ✨</span>
+    <input type="checkbox" class="like" id="w7"><label class="heart" for="w7" title="Save to wishlist">♥</label>
+    <div class="pic">🚲<img src="images/7.jpg" alt=""></div>
+    <h3>Cycle with lock</h3>
+    <p><b>₹2200</b> <s>₹5500</s></p>
+    <details><summary>Note from a Electrical senior</summary><p>Brakes serviced. I will hand over both keys.</p></details>
+    <input type="checkbox" class="add" id="p7" form="order" name="item7" value="Cycle with lock, Rs 2200"><label class="btn" for="p7"></label>
+  </article>
+  <article class="card lab">
+    
+    <input type="checkbox" class="like" id="w8"><label class="heart" for="w8" title="Save to wishlist">♥</label>
+    <div class="pic">🤖<img src="images/8.jpg" alt=""></div>
+    <h3>Arduino starter kit</h3>
+    <p><b>₹700</b> <s>₹1600</s></p>
+    <details><summary>Note from a ECE senior</summary><p>All sensors tested for my minor project.</p></details>
+    <input type="checkbox" class="add" id="p8" form="order" name="item8" value="Arduino starter kit, Rs 700"><label class="btn" for="p8"></label>
+  </article>
+  <article class="card room">
+    
+    <input type="checkbox" class="like" id="w9"><label class="heart" for="w9" title="Save to wishlist">♥</label>
+    <div class="pic">🕰️<img src="images/9.jpg" alt=""></div>
+    <h3>Casio-style wall clock</h3>
+    <p><b>₹180</b> <s>₹450</s></p>
+    <details><summary>Note from a IT senior</summary><p>Silent hands, so it will not disturb your sleep.</p></details>
+    <input type="checkbox" class="add" id="p9" form="order" name="item9" value="Casio-style wall clock, Rs 180"><label class="btn" for="p9"></label>
+  </article>
+  <article class="card room">
+    
+    <input type="checkbox" class="like" id="w10"><label class="heart" for="w10" title="Save to wishlist">♥</label>
+    <div class="pic">🌀<img src="images/10.jpg" alt=""></div>
+    <h3>Mini table fan</h3>
+    <p><b>₹320</b> <s>₹750</s></p>
+    <details><summary>Note from a Civil senior</summary><p>Kept me cool through two summers.</p></details>
+    <input type="checkbox" class="add" id="p10" form="order" name="item10" value="Mini table fan, Rs 320"><label class="btn" for="p10"></label>
+  </article>
+  <article class="card books">
+    
+    <input type="checkbox" class="like" id="w11"><label class="heart" for="w11" title="Save to wishlist">♥</label>
+    <div class="pic">💻<img src="images/11.jpg" alt=""></div>
+    <h3>C and Python books</h3>
+    <p><b>₹360</b> <s>₹950</s></p>
+    <details><summary>Note from a CSE senior</summary><p>I learnt my first loop from these.</p></details>
+    <input type="checkbox" class="add" id="p11" form="order" name="item11" value="C and Python books, Rs 360"><label class="btn" for="p11"></label>
+  </article>
+  <article class="card lab">
+    
+    <input type="checkbox" class="like" id="w12"><label class="heart" for="w12" title="Save to wishlist">♥</label>
+    <div class="pic">🥽<img src="images/12.jpg" alt=""></div>
+    <h3>Safety goggles</h3>
+    <p><b>₹90</b> <s>₹250</s></p>
+    <details><summary>Note from a Mechanical senior</summary><p>Clear lenses with no scratches.</p></details>
+    <input type="checkbox" class="add" id="p12" form="order" name="item12" value="Safety goggles, Rs 90"><label class="btn" for="p12"></label>
+  </article>
+  <article class="card more">
+    
+    <input type="checkbox" class="like" id="w13"><label class="heart" for="w13" title="Save to wishlist">♥</label>
+    <div class="pic">🎒<img src="images/13.jpg" alt=""></div>
+    <h3>College backpack</h3>
+    <p><b>₹550</b> <s>₹1400</s></p>
+    <details><summary>Note from a ECE senior</summary><p>Fits a laptop. Zips work well.</p></details>
+    <input type="checkbox" class="add" id="p13" form="order" name="item13" value="College backpack, Rs 550"><label class="btn" for="p13"></label>
+  </article>
+  <article class="card more">
+    <span class="sticker">Placement lucky 🍀</span>
+    <input type="checkbox" class="like" id="w14"><label class="heart" for="w14" title="Save to wishlist">♥</label>
+    <div class="pic">🧥<img src="images/14.jpg" alt=""></div>
+    <h3>Formal blazer, size 40</h3>
+    <p><b>₹900</b> <s>₹2500</s></p>
+    <details><summary>Note from a Electrical senior</summary><p>Worn for placements and it brought me luck.</p></details>
+    <input type="checkbox" class="add" id="p14" form="order" name="item14" value="Formal blazer, size 40, Rs 900"><label class="btn" for="p14"></label>
+  </article>
+  <article class="card more">
+    
+    <input type="checkbox" class="like" id="w15"><label class="heart" for="w15" title="Save to wishlist">♥</label>
+    <div class="pic">🏸<img src="images/15.jpg" alt=""></div>
+    <h3>Badminton racket pair</h3>
+    <p><b>₹450</b> <s>₹1200</s></p>
+    <details><summary>Note from a IT senior</summary><p>Restrung this year.</p></details>
+    <input type="checkbox" class="add" id="p15" form="order" name="item15" value="Badminton racket pair, Rs 450"><label class="btn" for="p15"></label>
+  </article>
+  <article class="card more">
+    
+    <input type="checkbox" class="like" id="w16"><label class="heart" for="w16" title="Save to wishlist">♥</label>
+    <div class="pic">🎧<img src="images/16.jpg" alt=""></div>
+    <h3>Wired headphones</h3>
+    <p><b>₹220</b> <s>₹600</s></p>
+    <details><summary>Note from a CSE senior</summary><p>Both sides work and the mic is clear.</p></details>
+    <input type="checkbox" class="add" id="p16" form="order" name="item16" value="Wired headphones, Rs 220"><label class="btn" for="p16"></label>
+  </article>
+</main>
+<section id="wish" class="panel"><h2>Your wishlist</h2><p class="nowish">Tap the heart on any product to save it.</p><div class="row s1"><span>📐 Engineering drawing kit</span><span>₹320</span><label for="w1">Remove</label></div><div class="row s2"><span>📚 First-year book set</span><span>₹780</span><label for="w2">Remove</label></div><div class="row s3"><span>🥼 Lab coat, size M</span><span>₹150</span><label for="w3">Remove</label></div><div class="row s4"><span>🧮 Scientific calculator</span><span>₹500</span><label for="w4">Remove</label></div><div class="row s5"><span>💡 Study table lamp</span><span>₹280</span><label for="w5">Remove</label></div><div class="row s6"><span>🫖 Electric kettle</span><span>₹350</span><label for="w6">Remove</label></div><div class="row s7"><span>🚲 Cycle with lock</span><span>₹2200</span><label for="w7">Remove</label></div><div class="row s8"><span>🤖 Arduino starter kit</span><span>₹700</span><label for="w8">Remove</label></div><div class="row s9"><span>🕰️ Casio-style wall clock</span><span>₹180</span><label for="w9">Remove</label></div><div class="row s10"><span>🌀 Mini table fan</span><span>₹320</span><label for="w10">Remove</label></div><div class="row s11"><span>💻 C and Python books</span><span>₹360</span><label for="w11">Remove</label></div><div class="row s12"><span>🥽 Safety goggles</span><span>₹90</span><label for="w12">Remove</label></div><div class="row s13"><span>🎒 College backpack</span><span>₹550</span><label for="w13">Remove</label></div><div class="row s14"><span>🧥 Formal blazer, size 40</span><span>₹900</span><label for="w14">Remove</label></div><div class="row s15"><span>🏸 Badminton racket pair</span><span>₹450</span><label for="w15">Remove</label></div><div class="row s16"><span>🎧 Wired headphones</span><span>₹220</span><label for="w16">Remove</label></div></section>
+<section class="panel"><h2>How Virasat works</h2><ol><li>Pick items from the shelf.</li><li>Choose a campus meeting point.</li><li>Check the item, then pay your senior.</li></ol></section>
+<p class="quote">“Spend less on things, save more for memories.” 💛</p>
+<section id="cart">
+  <h2>Your cart</h2>
+  <p class="empty">Nothing here yet. Pick something from the shelf.</p>
+  <div class="row r1"><span>Engineering drawing kit</span><span>₹320</span><label for="p1">Remove</label></div>
+  <div class="row r2"><span>First-year book set</span><span>₹780</span><label for="p2">Remove</label></div>
+  <div class="row r3"><span>Lab coat, size M</span><span>₹150</span><label for="p3">Remove</label></div>
+  <div class="row r4"><span>Scientific calculator</span><span>₹500</span><label for="p4">Remove</label></div>
+  <div class="row r5"><span>Study table lamp</span><span>₹280</span><label for="p5">Remove</label></div>
+  <div class="row r6"><span>Electric kettle</span><span>₹350</span><label for="p6">Remove</label></div>
+  <div class="row r7"><span>Cycle with lock</span><span>₹2200</span><label for="p7">Remove</label></div>
+  <div class="row r8"><span>Arduino starter kit</span><span>₹700</span><label for="p8">Remove</label></div>
+  <div class="row r9"><span>Casio-style wall clock</span><span>₹180</span><label for="p9">Remove</label></div>
+  <div class="row r10"><span>Mini table fan</span><span>₹320</span><label for="p10">Remove</label></div>
+  <div class="row r11"><span>C and Python books</span><span>₹360</span><label for="p11">Remove</label></div>
+  <div class="row r12"><span>Safety goggles</span><span>₹90</span><label for="p12">Remove</label></div>
+  <div class="row r13"><span>College backpack</span><span>₹550</span><label for="p13">Remove</label></div>
+  <div class="row r14"><span>Formal blazer, size 40</span><span>₹900</span><label for="p14">Remove</label></div>
+  <div class="row r15"><span>Badminton racket pair</span><span>₹450</span><label for="p15">Remove</label></div>
+  <div class="row r16"><span>Wired headphones</span><span>₹220</span><label for="p16">Remove</label></div>
+
+  <p class="total"></p>
+  <p class="total"></p>
+  <form id="order" action="success.html">
+    <h2>Arrange the handover</h2>
+    <input type="text" name="name" placeholder="Your name" required>
+    <input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+    <select name="meeting_point" required><option value="">Choose a meeting point</option><option>Library gate</option><option>Canteen</option><option>Hostel reception</option></select>
+    <button class="btn">Reserve items</button>
+  </form>
+</section>
+<footer>Virasat is a student project. Listings are samples.</footer>
+</body>
+</html>

@@ -5,7 +5,9 @@
 A campus store where juniors buy books, lab gear and hostel items from seniors.
 
 Developed by: Akshita Singh
+
 Course: Web Designing Workshop (25VA151), Semester I
+
 Description:
 Virasat is an e-commerce website built using HTML and CSS, where junior students can browse books, lab gear, room essentials and other items passed on by seniors. The name means "legacy", reflecting the idea of useful things moving from one batch to the next.
 

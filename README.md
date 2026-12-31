@@ -4,8 +4,16 @@
 
 A campus store where juniors buy books, lab gear and hostel items from seniors.
 
-**Made by:** Akshita Singh  
-**Course:** Web Designing Workshop (25VA151), Semester I
+Developed by: Akshita Singh
+Course: Web Designing Workshop (25VA151), Semester I
+Description:
+Virasat is an e-commerce website built using HTML and CSS, where junior students can browse books, lab gear, room essentials and other items passed on by seniors. The name means "legacy", reflecting the idea of useful things moving from one batch to the next.
+
+The website offers category filters, product cards with a note from a senior, a wishlist, a shopping cart with an automatic total, and a checkout form for choosing a campus meeting point. It also includes sign-in and order confirmation pages.
+
+The project demonstrates semantic HTML, forms with input validation, Flexbox, CSS Grid, responsive design, the :has() selector and CSS counters. It currently uses sample listings, and sign-in and ordering are demonstrations without a backend.
+
+Objective: To help students save money and reuse items through a simple, student-friendly shopping website.
 
 ## Features
 - 16 sample products with category filters
